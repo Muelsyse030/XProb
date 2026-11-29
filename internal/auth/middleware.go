@@ -41,6 +41,7 @@ func requireWorkspaceRole(
 			c.AbortWithStatus(http.StatusForbidden)
 			return
 		}
+
 		c.Next()
 	}
 }
